@@ -1,0 +1,1 @@
+lets collect all krunner plugins available in this wiki !
